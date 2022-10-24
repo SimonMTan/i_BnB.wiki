@@ -1,6 +1,6 @@
 # Welcome to the i_BnB wiki!
 
-## **[API DOCUMENTATION## ](https://github.com/SimonMTan/i_BnB/wiki/API-Routes)**
+## **[API DOCUMENTATION](https://github.com/SimonMTan/i_BnB/wiki/API-Routes)**
 API routes used to interact with the database.
 
 ## **[DATABASE Schema](https://github.com/SimonMTan/i_BnB/wiki/Database-Schema)**
